@@ -13,7 +13,7 @@ Relocating to Charlotte, NC in spring 2027 and open to remote roles.
 ## How I work
 I own the product, user experience and architecture, direct AI coding agents (Claude, Codex, Gemini and others), and test and ship the releases. Allospend's pipeline includes automated tests, secret scanning and security checks.
 
-Before that, I built Chrea, a social event app, by hand.
+Before that, I co-built Chrea, a social event app, by hand.
 
 ## Toolbox
 **Languages:** TypeScript · JavaScript · Swift · HTML · CSS
