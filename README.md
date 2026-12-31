@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 4,055, PRs 6, Issues 0, Stars 0, Repos 16" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="Languages: JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 280, PRs 6, Issues 0, Stars 0, Repos 8" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="Languages: TypeScript 62%, HTML 14%, Swift 12%, Rich Text Format 5%, Other 7%" width="49%"></picture>
 </p>
 
 <p align="center">
@@ -76,7 +76,7 @@
 </ul>
 
 <h4>Numbers</h4>
-<p>5,665 contributions in the past year, 4,055 commits, 6 pull requests, 16 repositories. JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%.</p>
+<p>5,665 contributions in the past year, 280 commits, 6 pull requests, 8 repositories. TypeScript 62%, HTML 14%, Swift 12%, Rich Text Format 5%, Other 7%.</p>
 
 <h4>Links</h4>
 <ul>
