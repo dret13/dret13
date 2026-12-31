@@ -1,0 +1,59 @@
+{
+  "username": "dret13",
+  "name": "DEANDRE",
+  "fullName": "DeAndre Taylor",
+  "role": "Software developer & IT professional",
+  "location": { "now": "St. Louis, MO", "next": "Charlotte, NC (2027)" },
+  "note": "Open to remote",
+  "timezone": "America/Chicago",
+  "about": [
+    { "message": "Building Allospend: group expenses, split and settled", "when": "today" },
+    { "message": "Studying for CompTIA Network+", "when": "this week" },
+    { "message": "Shipped Allospend 8.0 to the App Store", "date": "2026-12-29" },
+    { "message": "Co-built Chrea, my first app, by hand", "date": "2023" }
+  ],
+  "howIWork": "I own the product, user experience and architecture, direct AI coding agents (Claude, Codex, Gemini and others), and test and ship the releases.",
+  "stack": [
+    "Swift", "TypeScript", "JavaScript", "React Native", "Next.js", "Node.js", "Express", "GraphQL",
+    "PostgreSQL", "MongoDB", "Redis", "AWS", "Cloudflare", "Railway", "GitHub Actions", "Xcode"
+  ],
+  "projectsNote": "Showcases below. Product source code is private.",
+  "projects": [
+    {
+      "name": "Allospend",
+      "url": "https://github.com/dret13/allospend-showcase",
+      "description": "Splits and tracks group expenses so one person isn't stuck chasing money.",
+      "language": "JavaScript",
+      "tags": ["SwiftUI", "Next.js", "MongoDB"]
+    },
+    {
+      "name": "Lettered",
+      "url": "https://github.com/dret13/lettered-showcase",
+      "description": "Members-only social network for Divine Nine fraternities and sororities.",
+      "language": "TypeScript",
+      "tags": ["React Native", "GraphQL", "AWS"]
+    },
+    {
+      "name": "Ticipate",
+      "url": null,
+      "label": "Prototype",
+      "description": "Local, real-time updates so you know what to expect before you arrive.",
+      "language": "TypeScript",
+      "tags": ["SwiftUI", "NestJS", "PostGIS"]
+    },
+    {
+      "name": "Formbix",
+      "url": null,
+      "label": "Prototype",
+      "description": "Helps founders compare business structures across U.S. states.",
+      "language": "TypeScript",
+      "tags": ["React", "Supabase", "Vite"]
+    }
+  ],
+  "links": [
+    { "name": "LinkedIn", "icon": "LinkedIn", "url": "https://www.linkedin.com/in/deandret13" },
+    { "name": "GitHub", "icon": "GitHub", "url": "https://github.com/dret13" },
+    { "name": "Email", "icon": "Email", "url": "mailto:deandret52@gmail.com" },
+    { "name": "Allospend", "icon": "Website", "url": "https://www.allospend.app/" }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+profile/data/
+
+# Original photos stay private; only the 40x40 grid in profile/portrait.json is published.
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.heic
+*.HEIC
+*.png
+*.PNG
+.DS_Store
