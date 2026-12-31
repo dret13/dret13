@@ -145,11 +145,11 @@ function stack({ C, mode, config }) {
 }
 
 // ---------- 4. stats ----------
-const statItems = data => [['Commits', data.commits], ['PRs', data.pullRequests], ['Issues', data.issues], ['Stars', data.stars], ['Repos', data.repos]];
+const statItems = data => [['Commits', data.commits], ['PRs', data.pullRequests], ['Repos', data.repos]];
 function stats({ C, data }) {
   const w = HALF, h = 440, floor = 378, pitch = 25, size = 21.5, rowCount = 9, items = statItems(data), heights = towerHeights(items.map(i => i[1]), rowCount), shades = ramp([C.levels[2], C.levels[4]], rowCount);
   return frame(C, w, h, { title: 'STATS', seed: 31 }) + sampleLabel(C, data, w - 24, 50) + items.map(([name, value], i) => {
-    const x = 44 + i * 113, middle = x + 1.5 * pitch - 2, blocks = heights[i];
+    const x = w / items.length * (i + .5) - (2 * pitch + size) / 2, middle = x + 1.5 * pitch - 2, blocks = heights[i];
     const empty = [0, 1, 2].map(k => `<rect x="${x + k * pitch + 1}" y="${floor - pitch + 1}" width="${size - 2}" height="${size - 2}" rx="4" fill="${C.levels[0]}" stroke="${C.border}" stroke-width="2"/>`).join('');
     const tower = Array.from({ length: blocks }, (_, row) => animated('drop', .2 + i * .15 + row * .13, squares([0, 1, 2].map(k => [x + k * pitch, floor - (row + 1) * pitch]), size, shades[row]))).join('');
     return empty + tower + animated('fade', .4 + i * .15 + blocks * .13, text(middle, floor - Math.max(1, blocks) * pitch - 12, format(value), { size: 25, bold: true, fill: C.text, anchor: 'middle' })) + text(middle, floor + 28, name, { size: 18, fill: C.secondary, anchor: 'middle' });
