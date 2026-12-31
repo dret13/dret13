@@ -56,18 +56,33 @@ const REPO_FIELDS = `pageInfo { hasNextPage endCursor }
 const PUBLIC_REPOS = `query($login: String!, $author: ID!, $after: String) {
   user(login: $login) { repositories(first: 50, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) { ${REPO_FIELDS} } }
 }`;
-const ALL_REPOS = `query($affiliation: [RepositoryAffiliation], $author: ID!, $after: String) {
-  viewer { repositories(first: 50, after: $after, affiliations: $affiliation, ownerAffiliations: $affiliation, isFork: false) { ${REPO_FIELDS} } }
+const OWN_REPOS = `query($author: ID!, $after: String) {
+  viewer { repositories(first: 50, after: $after, affiliations: OWNER, ownerAffiliations: OWNER, isFork: false) { ${REPO_FIELDS} } }
+}`;
+const ORG_REPOS = `query($org: String!, $author: ID!, $after: String) {
+  organization(login: $org) { repositories(first: 50, after: $after, isFork: false) { ${REPO_FIELDS} } }
 }`;
 const authored = kind => `query($login: String!, $after: String) {
-  user(login: $login) { ${kind}(first: 100, after: $after) { pageInfo { hasNextPage endCursor } nodes { id } } }
+  user(login: $login) { ${kind}(first: 100, after: $after) { pageInfo { hasNextPage endCursor } nodes { id repository { owner { __typename login } } } } }
 }`;
+
+async function listRepos(source, login, author, contributions) {
+  if (source.name === 'GITHUB_TOKEN') return pages(source, PUBLIC_REPOS, { login, author }, d => d.user.repositories);
+  if (source.name === 'PROFILE_TOKEN') return pages(source, OWN_REPOS, { author }, d => d.viewer.repositories);
+  // A fine-grained organization token gets an empty list from "viewer.repositories", so ask the organization itself.
+  // Its name comes from the user's own pull requests and issues, which keeps it out of this public repo.
+  const owners = contributions.map(c => c.repository.owner).filter(o => o.__typename === 'Organization');
+  const lists = await Promise.all([...new Set(owners.map(o => o.login))].map(org => pages(source, ORG_REPOS, { org, author }, d => d.organization.repositories)));
+  // Stop here rather than publish totals with the organization missing.
+  if (!lists.flat().length) throw new FetchError(`${source.name}: no organization repos found. Check the token's resource owner and that it covers all repositories.`);
+  return lists.flat();
+}
 
 export async function collect(login, env) {
   const sources = [
     { name: 'GITHUB_TOKEN', token: env.GITHUB_TOKEN },
-    { name: 'PROFILE_TOKEN', token: env.PROFILE_TOKEN, affiliation: ['OWNER'] },
-    { name: 'PROFILE_TOKEN_ORG', token: env.PROFILE_TOKEN_ORG, affiliation: ['ORGANIZATION_MEMBER'] }
+    { name: 'PROFILE_TOKEN', token: env.PROFILE_TOKEN },
+    { name: 'PROFILE_TOKEN_ORG', token: env.PROFILE_TOKEN_ORG }
   ].filter(s => s.token);
   if (!sources.length) return null;
 
@@ -84,13 +99,11 @@ export async function collect(login, env) {
   // Sources overlap, so everything is keyed by id and counted once.
   const repos = new Map(), pulls = new Set(), issues = new Set();
   await Promise.all(sources.map(async source => {
-    const [repoList, pullList, issueList] = await Promise.all([
-      source.affiliation
-        ? pages(source, ALL_REPOS, { affiliation: source.affiliation, author: user.id }, d => d.viewer.repositories)
-        : pages(source, PUBLIC_REPOS, { login, author: user.id }, d => d.user.repositories),
+    const [pullList, issueList] = await Promise.all([
       pages(source, authored('pullRequests'), { login }, d => d.user.pullRequests),
       pages(source, authored('issues'), { login }, d => d.user.issues)
     ]);
+    const repoList = await listRepos(source, login, user.id, [...pullList, ...issueList]);
     repoList.forEach(r => repos.set(r.id, r));
     pullList.forEach(p => pulls.add(p.id));
     issueList.forEach(i => issues.add(i.id));

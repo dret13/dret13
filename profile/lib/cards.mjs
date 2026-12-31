@@ -105,7 +105,7 @@ const languageColors = C => [C.levels[4], C.levels[2], C.steel, C.levels[3], C.l
 function languages({ C, data }) {
   const w = HALF, h = 440, pitch = 30.5, shares = languageShares(data.languages), colors = languageColors(C);
   const cells = shares.flatMap((l, k) => Array(l.percent).fill(colors[k])).map((color, n) => square(36 + (n % 10) * pitch, 100 + Math.floor(n / 10) * pitch, 26.5, color, animate('pop', .2 + n * .024))).join('');
-  const legend = shares.map((l, k) => { const y = 132 + k * 58; return square(368, y - 16, 20, colors[k]) + text(400, y, l.name, { size: 21, fill: C.text }) + text(w - 34, y, `${l.percent}%`, { size: 21, bold: true, fill: C.text, anchor: 'end' }); }).join('');
+  const legend = shares.map((l, k) => { const y = 132 + k * 58; return square(368, y - 16, 20, colors[k]) + text(400, y, l.name, { size: Math.min(21, r1(150 / (l.name.length * .6))), fill: C.text }) + text(w - 34, y, `${l.percent}%`, { size: 21, bold: true, fill: C.text, anchor: 'end' }); }).join('');
   return frame(C, w, h, { title: 'LANGUAGES', seed: 37 }) + sampleLabel(C, data, w - 24, 50) + cells + legend + text(368, 396, '1 square = 1%', { size: 16, fill: C.secondary });
 }
 
