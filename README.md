@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 4,057, PRs 7, Issues 0, Stars 0, Repos 16" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 4,058, PRs 7, Issues 0, Stars 0, Repos 16" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="Languages: JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="5,668 contributions in the past year. Current streak 2 days. Longest streak 27 days (Feb 1 - Feb 27)." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="5,669 contributions in the past year. Current streak 2 days. Longest streak 27 days (Feb 1 - Feb 27)." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -76,7 +76,7 @@
 </ul>
 
 <h4>Numbers</h4>
-<p>5,668 contributions in the past year, 4,057 commits, 7 pull requests, 16 repositories. JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%.</p>
+<p>5,669 contributions in the past year, 4,058 commits, 7 pull requests, 16 repositories. JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%.</p>
 
 <h4>Links</h4>
 <ul>
