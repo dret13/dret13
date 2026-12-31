@@ -66,19 +66,22 @@ async function fontFaces(body) {
 }
 
 // ---------- animation ----------
-// Every card runs one 14 second loop: build, hold until 90%, clear, build again.
+// Every card runs one loop: build, hold, clear, build again. Steps are written in seconds, so a
+// different loop length only changes how long the finished card holds.
 // Without animation an element shows its finished state, which is also what reduced motion shows.
-export const LOOP_SECONDS = 14;
+export const LOOP_SECONDS = 30;
+const at = seconds => `${+(seconds / LOOP_SECONDS * 100).toFixed(3)}%`;
+const HOLD_END = at(LOOP_SECONDS - 1.4), CLEARED = at(LOOP_SECONDS - .98);
 const STYLE = `text{font-family:J,ui-monospace,monospace;font-weight:500;font-variant-ligatures:none;white-space:pre;paint-order:stroke;stroke:var(--card);stroke-width:7px;stroke-linejoin:round}.b{font-weight:800}.n{stroke:none}
 .pop,.fade,.draw,.flip,.drop,.once,.sweep{animation-duration:${LOOP_SECONDS}s;animation-iteration-count:infinite;animation-fill-mode:backwards;animation-timing-function:ease-out;transform-box:fill-box;transform-origin:center}
 .pop{animation-name:pop}.fade{animation-name:fade}.draw{animation-name:draw;transform-origin:top}.flip{animation-name:flip}.drop{animation-name:drop}.once{animation-name:once;opacity:0}.sweep{animation-name:sweep;opacity:0}
-@keyframes pop{0%{opacity:0;transform:scale(.1)}2.5%{opacity:1;transform:scale(1.18)}4%,90%{opacity:1;transform:none}93%,100%{opacity:0;transform:scale(.4)}}
-@keyframes fade{0%{opacity:0}4%,90%{opacity:1}93%,100%{opacity:0}}
-@keyframes draw{0%{transform:scaleY(0)}16%,90%{transform:none;opacity:1}93%{transform:none;opacity:0}100%{transform:scaleY(0);opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}2%{opacity:1}5%,90%{opacity:1;transform:none}93%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-90px)}2%{opacity:1}4%{transform:translateY(4px)}5%,90%{opacity:1;transform:none}93%,100%{opacity:0;transform:none}}
-@keyframes once{0%{opacity:0}2%,9%{opacity:1}15%,100%{opacity:0}}
-@keyframes sweep{0%{opacity:0;transform:translateX(0)}2%{opacity:1}11%{opacity:1}13%,100%{opacity:0;transform:translateX(var(--distance))}}
+@keyframes pop{0%{opacity:0;transform:scale(.1)}${at(.35)}{opacity:1;transform:scale(1.18)}${at(.56)},${HOLD_END}{opacity:1;transform:none}${CLEARED},100%{opacity:0;transform:scale(.4)}}
+@keyframes fade{0%{opacity:0}${at(.56)},${HOLD_END}{opacity:1}${CLEARED},100%{opacity:0}}
+@keyframes draw{0%{transform:scaleY(0)}${at(2.24)},${HOLD_END}{transform:none;opacity:1}${CLEARED}{transform:none;opacity:0}100%{transform:scaleY(0);opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}${at(.28)}{opacity:1}${at(.7)},${HOLD_END}{opacity:1;transform:none}${CLEARED},100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-90px)}${at(.28)}{opacity:1}${at(.56)}{transform:translateY(4px)}${at(.7)},${HOLD_END}{opacity:1;transform:none}${CLEARED},100%{opacity:0;transform:none}}
+@keyframes once{0%{opacity:0}${at(.28)},${at(1.26)}{opacity:1}${at(2.1)},100%{opacity:0}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}${at(.28)}{opacity:1}${at(1.54)}{opacity:1}${at(1.82)},100%{opacity:0;transform:translateX(var(--distance))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
 export const animate = (name, delay) => `class="${name}" style="animation-delay:${+delay.toFixed(2)}s"`;
 export const animated = (name, delay, content) => `<g ${animate(name, delay)}>${content}</g>`;
