@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 280, PRs 6, Issues 0, Stars 0, Repos 8" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="Languages: TypeScript 62%, HTML 14%, Swift 12%, Rich Text Format 5%, Other 7%" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 282, PRs 7, Issues 0, Stars 0, Repos 8" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="Languages: TypeScript 61%, HTML 14%, Swift 12%, Rich Text Format 5%, Other 8%" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="5,665 contributions in the past year. Current streak 1 day. Longest streak 27 days (Feb 1 - Feb 27)." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="5,668 contributions in the past year. Current streak 2 days. Longest streak 27 days (Feb 1 - Feb 27)." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -76,7 +76,7 @@
 </ul>
 
 <h4>Numbers</h4>
-<p>5,665 contributions in the past year, 280 commits, 6 pull requests, 8 repositories. TypeScript 62%, HTML 14%, Swift 12%, Rich Text Format 5%, Other 7%.</p>
+<p>5,668 contributions in the past year, 282 commits, 7 pull requests, 8 repositories. TypeScript 61%, HTML 14%, Swift 12%, Rich Text Format 5%, Other 8%.</p>
 
 <h4>Links</h4>
 <ul>
