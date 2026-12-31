@@ -6,18 +6,20 @@ export const PALETTES = {
   light: {
     card: '#EEF7F5', border: '#C5DEDA', text: '#04211F', secondary: '#45635F',
     levels: ['#DCEBE8', '#A3DACF', '#3FB8A5', '#008978', '#004F47'],
-    amber: '#A8500F', steel: '#7C9296', line: '#008978', accent: '#004F47',
+    steel: '#7C9296', line: '#008978', accent: '#004F47',
     glow: '#FFFFFF', spike: '#008978', tube: '#C9E9E2',
     shafts: ['#A3DACF', '#3FB8A5', '#FFFFFF', '#A3DACF', '#9DB5BC'], shaftStrength: 1.1, hairline: '#FFFFFF',
-    headerVeil: [[0, .5], [.4, .3], [1, .1]]
+    headerVeil: [[0, .5], [.4, .3], [1, .1]],
+    tracks: { software: '#00695C', it: '#245F8A', product: '#66548F' }
   },
   dark: {
     card: '#04110F', border: '#14403A', text: '#E9F7F4', secondary: '#8FB3AD',
     levels: ['#0B2420', '#0A4A42', '#007768', '#0CA191', '#4FE0C8'],
-    amber: '#F2A65A', steel: '#9DB5BC', line: '#4FE0C8', accent: '#4FE0C8',
+    steel: '#9DB5BC', line: '#4FE0C8', accent: '#4FE0C8',
     glow: '#C9FFF4', spike: '#C9FFF4', tube: '#0A4A42',
     shafts: ['#007768', '#0CA191', '#0A4A42', '#4FE0C8', '#7F9B9E'], shaftStrength: 1, hairline: '#C9FFF4',
-    headerVeil: [[0, .55], [.3, .35], [1, .12]]
+    headerVeil: [[0, .55], [.3, .35], [1, .12]],
+    tracks: { software: '#4FE0C8', it: '#A6D8F7', product: '#C6BBEE' }
   }
 };
 const BORDER_OPACITY = .75;

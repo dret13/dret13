@@ -2,20 +2,76 @@
   "username": "dret13",
   "name": "DEANDRE",
   "fullName": "DeAndre Taylor",
-  "role": "Software developer & IT professional",
   "location": { "now": "St. Louis, MO", "next": "Charlotte, NC (2027)" },
   "note": "Open to remote",
   "timezone": "America/Chicago",
+  "tracks": [
+    {
+      "id": "software",
+      "title": "Software",
+      "role": "Software developer",
+      "claim": "Builds and ships iOS and web apps",
+      "proof": [
+        ["1,800+", "automated test files across two apps"],
+        ["20", "automated workflows, with security scans"],
+        ["3", "companion web tools live for Lettered"]
+      ]
+    },
+    {
+      "id": "it",
+      "title": "IT support",
+      "role": "IT support",
+      "claim": "4+ years keeping people connected",
+      "proof": [
+        ["40+", "tickets a week, for a campus of 30,000+"],
+        ["30+", "tickets a day in telecom, plus 10+ calls"],
+        ["10", "devices imaged a week, on average"]
+      ]
+    },
+    {
+      "id": "product",
+      "title": "Product & project",
+      "role": "Product & project",
+      "claim": "Takes ideas from need to release",
+      "proof": [
+        ["2", "apps taken from concept to the App Store"],
+        ["7", "trailers a shift coordinated, on average"],
+        ["40+", "member NSBE chapter led as Vice President"]
+      ]
+    }
+  ],
   "about": [
-    { "message": "Building Allospend: group expenses, split and settled", "when": "today" },
-    { "message": "Studying for CompTIA Network+", "when": "this week" },
-    { "message": "Shipped Allospend 8.0 to the App Store", "date": "2026-12-29" },
-    { "message": "Co-built Chrea, my first app, by hand", "date": "2023" }
+    { "track": "software", "message": "Building Allospend: group expenses, split and settled", "when": "today" },
+    { "track": "it", "message": "Studying for CompTIA Network+", "when": "this week" },
+    { "track": "software", "message": "Shipped Allospend 8.0 to the App Store", "date": "2026-12-29" },
+    { "track": "product", "message": "Coordinating freight at Ace Hardware", "when": "Apr 2026 - now" },
+    { "track": "software", "message": "Launched Lettered on the App Store", "when": "Jan 2026" },
+    { "track": "it", "message": "Technical support at Socket Telecom", "when": "2023 - 2025" },
+    { "track": "software", "message": "Co-built Chrea, my first app, by hand", "when": "2023" },
+    { "track": "it", "message": "Earned a B.S. in Information Technology", "when": "Dec 2022" },
+    { "track": "it", "message": "Technical support at the University of Missouri", "when": "2019 - 2022" }
   ],
   "howIWork": "I own the product, user experience and architecture, direct AI coding agents (Claude, Codex, Gemini and others), and test and ship the releases.",
   "stack": [
-    "Swift", "TypeScript", "JavaScript", "React Native", "Next.js", "Node.js", "Express", "GraphQL",
-    "PostgreSQL", "MongoDB", "Redis", "AWS", "Cloudflare", "Railway", "GitHub Actions", "Xcode"
+    {
+      "track": "software",
+      "tools": [
+        "Swift", "TypeScript", "JavaScript", "React Native", "Next.js", "Node.js", "Express", "GraphQL",
+        "PostgreSQL", "MongoDB", "Redis", "AWS", "Cloudflare", "Railway", "GitHub Actions", "Xcode"
+      ]
+    },
+    {
+      "track": "it",
+      "tools": [
+        "Windows", "macOS", "Active Directory", "Networking", "Device Imaging"
+      ]
+    },
+    {
+      "track": "product",
+      "tools": [
+        "Excel", "E2open", "Adobe Suite"
+      ]
+    }
   ],
   "projectsNote": "Showcases below. Product source code is private.",
   "projects": [
