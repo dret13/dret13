@@ -4,20 +4,20 @@ import { r1, rng, squares } from './draw.mjs';
 
 export const PALETTES = {
   light: {
-    card: '#EEF7F5', border: '#C5DEDA', text: '#04211F', secondary: '#45635F',
-    levels: ['#DCEBE8', '#A3DACF', '#3FB8A5', '#008978', '#004F47'],
-    steel: '#7C9296', line: '#008978', accent: '#004F47',
-    glow: '#FFFFFF', spike: '#008978', tube: '#C9E9E2',
-    shafts: ['#A3DACF', '#3FB8A5', '#FFFFFF', '#A3DACF', '#9DB5BC'], shaftStrength: 1.1, hairline: '#FFFFFF',
+    card: '#F0F6FB', border: '#C6D8E6', text: '#0A1D2B', secondary: '#48606F',
+    levels: ['#DDE9F2', '#A9CCE4', '#5B9BC6', '#245F8A', '#123E5E'],
+    steel: '#8A8F98', line: '#245F8A', accent: '#123E5E',
+    glow: '#FFFFFF', spike: '#245F8A', tube: '#CFE3F1',
+    shafts: ['#A9CCE4', '#5B9BC6', '#FFFFFF', '#A9CCE4', '#A3AFBB'], shaftStrength: 1.1, hairline: '#FFFFFF',
     headerVeil: [[0, .5], [.4, .3], [1, .1]],
     tracks: { software: '#00695C', it: '#245F8A', product: '#66548F' }
   },
   dark: {
-    card: '#04110F', border: '#14403A', text: '#E9F7F4', secondary: '#8FB3AD',
-    levels: ['#0B2420', '#0A4A42', '#007768', '#0CA191', '#4FE0C8'],
-    steel: '#9DB5BC', line: '#4FE0C8', accent: '#4FE0C8',
-    glow: '#C9FFF4', spike: '#C9FFF4', tube: '#0A4A42',
-    shafts: ['#007768', '#0CA191', '#0A4A42', '#4FE0C8', '#7F9B9E'], shaftStrength: 1, hairline: '#C9FFF4',
+    card: '#050D15', border: '#1B3A50', text: '#EAF4FB', secondary: '#92AEC1',
+    levels: ['#0D2130', '#17415D', '#2A6B94', '#559FCB', '#A6D8F7'],
+    steel: '#8E949E', line: '#A6D8F7', accent: '#A6D8F7',
+    glow: '#E3F4FF', spike: '#E3F4FF', tube: '#17415D',
+    shafts: ['#2A6B94', '#559FCB', '#17415D', '#A6D8F7', '#8593A0'], shaftStrength: 1, hairline: '#E3F4FF',
     headerVeil: [[0, .55], [.3, .35], [1, .12]],
     tracks: { software: '#4FE0C8', it: '#A6D8F7', product: '#C6BBEE' }
   }
