@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/tracks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/tracks-light.svg"><img src="profile/cards/tracks-light.svg" alt="Software: Builds and ships iOS and web apps. 1,800+ automated test files across two apps; 20 automated workflows, with security scans; 3 companion web tools live for Lettered. IT support: 4+ years keeping people connected. 40+ tickets a week, for a campus of 30,000+; 30+ tickets a day in telecom, plus 10+ calls; 10 devices imaged a week, on average. Product &amp; project: Takes ideas from need to release. 2 apps taken from concept to the App Store; 7 trailers a shift coordinated, on average; 40+ member NSBE chapter led as Vice President." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/tracks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/tracks-light.svg"><img src="profile/cards/tracks-light.svg" alt="Software: Builds and ships iOS and web apps. 1,800+ automated test files across two apps; 20 automated workflows, with security scans; 3 companion web tools live for Lettered. IT support: Nearly five years of tech support. 40+ tickets a week, for a campus of 30,000+; 30+ tickets a day in telecom, plus 10+ calls; 10 devices imaged a week, on average. Product &amp; project: Takes ideas from need to release. 2 apps taken from concept to the App Store; 7 trailers a shift coordinated, on average; 40+ member NSBE chapter led as Vice President." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -17,12 +17,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 4,061, PRs 7, Issues 0, Stars 0, Repos 16" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="Stats: Commits 4,064, PRs 7, Repos 18" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="Languages: JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="5,672 contributions in the past year. Current streak 2 days. Longest streak 27 days (Feb 1 - Feb 27)." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="5,677 contributions in the past year. Current streak 2 days. Longest streak 27 days (Feb 1 - Feb 27)." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -35,8 +35,8 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ticipate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-ticipate-light.svg"><img src="profile/cards/project-ticipate-light.svg" alt="Ticipate (prototype): Local, real-time updates so you know what to expect before you arrive. TypeScript, SwiftUI, NestJS, PostGIS" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-formbix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-formbix-light.svg"><img src="profile/cards/project-formbix-light.svg" alt="Formbix (prototype): Helps founders compare business structures across U.S. states. TypeScript, React, Supabase, Vite" width="49%"></picture>
+  <a href="https://github.com/dret13/ticipate-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ticipate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-ticipate-light.svg"><img src="profile/cards/project-ticipate-light.svg" alt="Ticipate (prototype): Local, real-time updates so you know what to expect before you arrive. TypeScript, SwiftUI, NestJS, PostGIS" width="49%"></picture></a>
+  <a href="https://github.com/dret13/formbix-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-formbix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-formbix-light.svg"><img src="profile/cards/project-formbix-light.svg" alt="Formbix (prototype): Helps founders compare business structures across U.S. states. TypeScript, React, Supabase, Vite" width="49%"></picture></a>
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@
 </ul>
 
 <h4>IT support</h4>
-<p>4+ years keeping people connected.</p>
+<p>Nearly five years of tech support.</p>
 <ul>
 <li>40+ tickets a week, for a campus of 30,000+</li>
 <li>30+ tickets a day in telecom, plus 10+ calls</li>
@@ -108,12 +108,12 @@
 <ul>
 <li><b><a href="https://github.com/dret13/allospend-showcase">Allospend</a></b>: Splits and tracks group expenses so one person isn't stuck chasing money. JavaScript, SwiftUI, Next.js, MongoDB.</li>
 <li><b><a href="https://github.com/dret13/lettered-showcase">Lettered</a></b>: Members-only social network for Divine Nine fraternities and sororities. TypeScript, React Native, GraphQL, AWS.</li>
-<li><b>Ticipate</b> (prototype): Local, real-time updates so you know what to expect before you arrive. TypeScript, SwiftUI, NestJS, PostGIS.</li>
-<li><b>Formbix</b> (prototype): Helps founders compare business structures across U.S. states. TypeScript, React, Supabase, Vite.</li>
+<li><b><a href="https://github.com/dret13/ticipate-showcase">Ticipate</a></b> (prototype): Local, real-time updates so you know what to expect before you arrive. TypeScript, SwiftUI, NestJS, PostGIS.</li>
+<li><b><a href="https://github.com/dret13/formbix-showcase">Formbix</a></b> (prototype): Helps founders compare business structures across U.S. states. TypeScript, React, Supabase, Vite.</li>
 </ul>
 
 <h4>Numbers</h4>
-<p>5,672 contributions in the past year, 4,061 commits, 7 pull requests, 16 repositories. JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%.</p>
+<p>5,677 contributions in the past year, 4,064 commits, 7 pull requests, 18 repositories. JavaScript 38%, TypeScript 32%, Swift 22%, HTML 4%, Other 4%.</p>
 
 <h4>Links</h4>
 <ul>
