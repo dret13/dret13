@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" alt="About: Building Allospend: group expenses, split and settled (today); Studying for CompTIA Network+ (this week); Shipped Allospend 8.0 to the App Store (2 days ago); Coordinating freight at Ace Hardware (Apr 2026 - now); Launched Lettered on the App Store (Jan 2026); Technical support at Socket Telecom (2023 - 2025); Co-built Chrea, my first app, by hand (2023); Earned a B.S. in Information Technology (Dec 2022); Technical support at the University of Missouri (2019 - 2022)" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" alt="About: Building Allospend: group expenses, split and settled (today); Studying for CompTIA Network+ (this week); Shipped Allospend 8.0 to the App Store (3 days ago); Coordinating freight at Ace Hardware (Apr 2026 - now); Launched Lettered on the App Store (Jan 2026); Technical support at Socket Telecom (2023 - 2025); Co-built Chrea, my first app, by hand (2023); Earned a B.S. in Information Technology (Dec 2022); Technical support at the University of Missouri (2019 - 2022)" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@
 <ul>
 <li>Building Allospend: group expenses, split and settled (today)</li>
 <li>Studying for CompTIA Network+ (this week)</li>
-<li>Shipped Allospend 8.0 to the App Store (2 days ago)</li>
+<li>Shipped Allospend 8.0 to the App Store (3 days ago)</li>
 <li>Coordinating freight at Ace Hardware (Apr 2026 - now)</li>
 <li>Launched Lettered on the App Store (Jan 2026)</li>
 <li>Technical support at Socket Telecom (2023 - 2025)</li>
